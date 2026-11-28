@@ -160,7 +160,21 @@ The current version demonstrates the basic payment request and transaction manag
 - Payment confirmation and digital receipts.
 - Improved reporting and transaction analytics.
 - Deployment for real-world testing.
+## What I Learned
 
+Developing LipaQR has been an important learning experience that strengthened my interest in computer science and software development.
+
+Through this project, I gained practical experience in:
+
+- **Frontend Development:** Understanding how React, JavaScript and CSS can be used to build interactive user interfaces.
+- **Backend Development:** Learning how Node.js and Express.js handle requests, manage application logic and provide data through APIs.
+- **Frontend–Backend Integration:** Understanding how a web application communicates with a backend to retrieve information and submit payment requests.
+- **Database Management:** Exploring how SQLite stores and retrieves transaction and service information.
+- **API Development and Testing:** Creating and testing API endpoints for payment requests and transaction management.
+- **Problem-Solving:** Identifying errors, debugging code and improving the application through practical experimentation.
+- **Version Control:** Using Git and GitHub to manage project files, document development progress and share my work.
+
+Most importantly, this project taught me that technology can be applied to address practical challenges in local communities. It motivated me to deepen my knowledge of software engineering and develop more reliable, secure and accessible digital solutions.
 ## Important Notice
 
 LipaQR is an independent development project and is not an official Lamu County Government payment platform. It is not currently authorized to collect government revenue or process real financial transactions.
