@@ -10,6 +10,20 @@ LipaQR explores a QR-based payment system inspired by digital payment solutions 
 
 The current version is an early-stage prototype. It uses simulated payments and is not connected to Safaricom M-Pesa or any live financial institution.
 
+## Application Screenshots
+
+### 1. Admin Dashboard
+
+![LipaQR Admin Dashboard](dashboard.png.png)
+
+### 2. Payment Portal
+
+![LipaQR Payment Portal](payment-portal.png.png)
+
+### 3. Transaction Management
+
+![LipaQR Transaction Management](transactions.png.png)
+
 ## Key Features
 
 - **Admin Dashboard:** A central interface for viewing payment activity.
